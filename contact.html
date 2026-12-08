@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Easymart</title>
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js" defer></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+<header>
+<div class="logo">
+<h2>Easymart</h2>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html" class="active">Contact</a>
+<a href="admin.html" hidden aria-hidden="true">Admin</a>
+</nav>
+<div class="icons">
+<div class="cart" id="cart-icon">
+<i class="fas fa-shopping-cart"></i>
+<span id="cart-count">0</span>
+</div>
+<a href="#" class="profile">
+<i class="fas fa-user"></i>
+</a>
+</div>
+</header>
+<section class="contact-hero contact-hero-new" style="margin-top: 120px;">
+<div class="contact-hero-copy">
+<span class="friendly-kicker"><i class="fas fa-hand-wave"></i> We are here to help</span>
+<h1>Let’s make your shopping experience better.</h1>
+<p>Have a question, need help with an order, or simply want to share feedback? Our friendly team would love to hear from you.</p>
+</div>
+<div class="contact-hero-card"><i class="fas fa-headset"></i><strong>Quick support</strong><span>Usually replies within one business day</span></div>
+</section>
+<section class="contact-content contact-content-new">
+<div class="contact-details">
+<span class="section-label">Contact Easymart</span>
+<h2>Choose the easiest way to reach us.</h2>
+<p class="contact-intro">Whether you prefer a quick call, a message, or a visit, we’ll help you find a simple solution.</p>
+<div class="details-grid">
+<div class="detail-item">
+<i class="fas fa-map-marker-alt"></i>
+<h3>Visit Us</h3>
+<p>Kangaru, Embu, Kenya</p>
+<button class="directions-trigger" type="button" aria-haspopup="dialog" aria-controls="directions-modal"><i class="fas fa-route" aria-hidden="true"></i> Get directions</button>
+</div>
+<div class="detail-item">
+<i class="fas fa-phone"></i>
+<h3>Call Us</h3>
+<p>+254 796 935 621</p>
+<a href="tel:+254796935621">Call customer care</a>
+</div>
+<div class="detail-item">
+<i class="fas fa-envelope"></i>
+<h3>Email Us</h3>
+<p>easymartkenya90@gmail.com</p>
+<a href="mailto:easymartkenya90@gmail.com">Send an email</a>
+</div>
+<div class="detail-item">
+<i class="fas fa-clock"></i>
+<h3>Opening Hours</h3>
+<p>Mon-Fri: 9AM-6PM<br>Sun: 10AM-4PM<br>Sat: Closed</p>
+</div>
+</div>
+<div class="support-note">
+<i class="fas fa-headset"></i>
+<div><strong>Need help with an order?</strong><p>Include your order number in your message so we can assist you faster.</p></div>
+</div>
+<div class="social-media" >
+<h3 style="padding: 18px;">Follow Easymart</h3>
+<a href="#" aria-label="Facebook" style="font-size: 40px; padding: 28px;"><i style="backgound-color: blue;" class="fab fa-facebook" data-name="Facebook"></i></a>
+<a href="#" aria-label="Twitter" style="font-size: 40px; padding: 28px; color: #222;" ><i class="fab fa-x" data-name="X"></i></a>
+<a href="#" aria-label="Instagram" style="font-size: 40px; padding: 28Px; color: #833AB4;"><i class="fab fa-instagram" data-name="Instagram"></i></a>
+<a href="#" aria-label="WhatsApp" style="font-size: 40px; padding: 28px; color: green;"><i class="fab fa-whatsapp" data-name="Whatsapp"></i></a>
+</div>
+</div>
+<div class="contact-form contact-form-new">
+<div class="form-heading"><span class="section-label">Send us a note</span><h2>How can we help?</h2><p>Tell us a little about what you need and our team will get back to you.</p></div>
+<form id="contact-form">
+<label for="name">Your name</label>
+<input type="text" id="name" name="name" required>
+<label for="email">Email address</label>
+<input type="email" id="email" name="email" placeholder="you@example.com" required>
+<label for="subject">What can we help with?</label>
+<input type="text" id="subject" name="subject" placeholder="Order, delivery, feedback..." required>
+<label for="message">Your message</label>
+<textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+<button type="submit"><i class="fas fa-paper-plane"></i> Send message</button>
+<p class="form-reassurance"><i class="fas fa-lock"></i> Your details are only used to respond to your message.</p>
+</form>
+</div>
+</section>
+<div class="map-dialog" id="directions-modal" hidden>
+  <section class="map-dialog-card" role="dialog" aria-modal="true" aria-labelledby="directions-title" aria-describedby="directions-description">
+    <button class="map-dialog-close" type="button" aria-label="Close directions"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+    <div class="map-dialog-heading">
+      <span class="section-label"><i class="fas fa-location-dot" aria-hidden="true"></i> Find Easymart</span>
+      <h2 id="directions-title">Find us on the map</h2>
+      <p id="directions-description"><i class="fas fa-map-pin" aria-hidden="true"></i> Kangaru, Embu, Kenya</p>
+    </div>
+    <div class="map-frame-wrap">
+      <iframe title="Map showing Kangaru, Embu, Kenya" src="https://maps.google.com/maps?q=Kangaru%2C%20Embu%2C%20Kenya&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <span class="map-location-badge"><i class="fas fa-store" aria-hidden="true"></i> Easymart · Kangaru</span>
+    </div>
+    <div class="map-dialog-footer">
+      <span><i class="fas fa-clock" aria-hidden="true"></i> Mon–Fri, 9AM–6PM</span>
+      <a href="https://www.google.com/maps/search/?api=1&query=Kangaru%2C%20Embu%2C%20Kenya" target="_blank" rel="noopener noreferrer">Open in Google Maps <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </div>
+  </section>
+</div>
+<section id="contact-feedbacks" class="contact-feedbacks-section">
+  <div class="feedbacks-inner">
+    <div class="section-heading">
+      <span class="section-label">Customer Feedback</span>
+      <h2>What shoppers say about Easymart.</h2>
+      <p>Real notes from customers ordering groceries and everyday home essentials.</p>
+    </div>
+
+    <div class="feedbacks-marquee" aria-label="Customer feedback marquee">
+      <div class="feedbacks-marquee-track">
+        <!-- Set 1 -->
+        <article class="feedback-card">
+          <div class="feedback-stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="feedback-quote">"Reliable delivery and neat packaging every time. Restocking cooking oil, flour, and rice takes minutes."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Wanjiku M.</span>
+            <span class="feedback-meta">Verified Shopper · Embu</span>
+          </div>
+        </article>
+
+        <article class="feedback-card">
+          <div class="feedback-stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="feedback-quote">"Support was quick and helpful when I needed to update my delivery details before dispatch."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Brian K.</span>
+            <span class="feedback-meta">Home Essentials Order</span>
+          </div>
+        </article>
+
+        <article class="feedback-card">
+          <div class="feedback-stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-stroke"></i>
+          </div>
+          <p class="feedback-quote">"Clear prices, honest product details, and dependable drop-offs without spending hours in lines."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Faith N.</span>
+            <span class="feedback-meta">Repeat Customer</span>
+          </div>
+        </article>
+
+        <article class="feedback-card">
+          <div class="feedback-stars" aria-label="5 out of 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="feedback-quote">"Everything arrived intact and well-organized. Makes weekly household shopping much calmer."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Dennis O.</span>
+            <span class="feedback-meta">Grocery Bundle</span>
+          </div>
+        </article>
+
+        <!-- Set 2 (duplicate for seamless infinite scroll) -->
+        <article class="feedback-card" aria-hidden="true">
+          <div class="feedback-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="feedback-quote">"Reliable delivery and neat packaging every time. Restocking cooking oil, flour, and rice takes minutes."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Wanjiku M.</span>
+            <span class="feedback-meta">Verified Shopper · Embu</span>
+          </div>
+        </article>
+
+        <article class="feedback-card" aria-hidden="true">
+          <div class="feedback-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="feedback-quote">"Support was quick and helpful when I needed to update my delivery details before dispatch."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Brian K.</span>
+            <span class="feedback-meta">Home Essentials Order</span>
+          </div>
+        </article>
+
+        <article class="feedback-card" aria-hidden="true">
+          <div class="feedback-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-stroke"></i>
+          </div>
+          <p class="feedback-quote">"Clear prices, honest product details, and dependable drop-offs without spending hours in lines."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Faith N.</span>
+            <span class="feedback-meta">Repeat Customer</span>
+          </div>
+        </article>
+
+        <article class="feedback-card" aria-hidden="true">
+          <div class="feedback-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="feedback-quote">"Everything arrived intact and well-organized. Makes weekly household shopping much calmer."</p>
+          <div class="feedback-author">
+            <span class="feedback-name">Dennis O.</span>
+            <span class="feedback-meta">Grocery Bundle</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+<div class="footer-content">
+<div class="footer-section">
+<h3>Easymart</h3>
+<p>Your trusted one-stop shop for quality groceries, household essentials, and everyday convenience.</p>
+<p><i class="fas fa-truck"></i> Reliable delivery countrywide across Kenya.</p>
+</div>
+<div class="footer-section">
+<h3>Customer Care</h3>
+<a href="contact.html">Help Centre</a>
+<a href="contact.html">Delivery Information</a>
+<a href="contact.html">Returns &amp; Refunds</a>
+<a href="contact.html">Give Feedback</a>
+</div>
+<div class="footer-section">
+<h3>Get in Touch</h3>
+<p><i class="fas fa-envelope"></i> easymartkenya90@gmail.com</p>
+<p><i class="fas fa-phone"></i> +254 796 935 621</p>
+<p><i class="fas fa-location-dot"></i> Kangaru, Embu, Kenya</p>
+<div class="footer-socials">
+<a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+</div>
+</div>
+<p class="footer-bottom">&copy; 2026 Easymart. All rights reserved. <span>Fresh choices, delivered simply.</span></p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="product-data.js"></script>
+<script src="script.js"></script>
+<script>
+document.getElementById('contact-form')?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const button = form.querySelector('button[type="submit"]');
+    button.disabled = true;
+    try {
+        const result = await window.EasyMartDB.submitContact(Object.fromEntries(new FormData(form)));
+        form.reset();
+        alert(result.message);
+    } catch (error) {
+        alert(error.message);
+    } finally {
+        button.disabled = false;
+    }
+});
+
+const directionsModal = document.getElementById('directions-modal');
+const directionsTrigger = document.querySelector('.directions-trigger');
+const closeDirectionsButton = directionsModal?.querySelector('.map-dialog-close');
+let previousDirectionsFocus;
+
+function closeDirections() {
+    if (!directionsModal || directionsModal.hidden) return;
+    directionsModal.hidden = true;
+    document.body.style.overflow = '';
+    previousDirectionsFocus?.focus();
+}
+
+directionsTrigger?.addEventListener('click', () => {
+    previousDirectionsFocus = directionsTrigger;
+    directionsModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    closeDirectionsButton?.focus();
+});
+closeDirectionsButton?.addEventListener('click', closeDirections);
+directionsModal?.addEventListener('click', event => {
+    if (event.target === directionsModal) closeDirections();
+});
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeDirections();
+});
+</script>
+<a class="whatsapp-float social-media" href="https://wa.me/254796935621?text=Hello%20Easymart%2C%20I%20need%20help" target="_blank" rel="noopener noreferrer" aria-label="Chat with Easymart on WhatsApp">
+<i class="fab fa-whatsapp" data-name="WhatsApp"></i>
+</a>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details - Easymart</title>
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js" defer></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+<div class="logo">
+<h2>Easymart</h2>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html" class="active">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="admin.html" hidden aria-hidden="true">Admin</a>
+</nav>
+<div class="icons">
+<div class="cart" id="cart-icon">
+<i class="fas fa-shopping-cart"></i>
+<span id="cart-count">0</span>
+</div>
+<a href="#" class="profile">
+<i class="fas fa-user"></i>
+</a>
+</div>
+</header>
+
+<section class="product-details" style="margin-top: 4em; margin-top: 7em;">
+<div class="details-image">
+<img id="detail-img" src="" alt="Product Image" fetchpriority="high" decoding="async">
+</div>
+<div class="details-info">
+<span id="detail-category" class="detail-category"></span>
+<h1 id="detail-name"></h1>
+<span id="detail-stock" class="stock-badge"></span>
+   <h2 id="detail-price"></h2>
+  <del id="detail-regular-price" class="detail-regular-price" hidden></del>
+    <div id="detail-size-picker" class="detail-control detail-size-picker" hidden>
+     <span class="detail-control-label" id="detail-size-label">Choose a size</span>
+     <div id="detail-size-options" class="detail-size-options" role="group" aria-labelledby="detail-size-label"></div>
+   </div>
+  <div class="detail-control">
+    <label for="detail-quantity">Quantity</label>
+    <input id="detail-quantity" type="number" min="1" max="99" value="1" inputmode="numeric">
+  </div>
+  <section class="detail-rating" aria-labelledby="detail-rating-heading">
+    <h3 id="detail-rating-heading">Rate this product</h3>
+    <div id="detail-rating-stars" class="rating-stars" role="group" aria-label="Rate this product"></div>
+    <p id="detail-rating-summary" aria-live="polite"></p>
+  </section>
+ <p id="detail-desc" class="detail-desc"></p>
+<div class="detail-facts" aria-label="Product information">
+<div class="detail-fact"><span>Category</span><strong id="detail-category-fact"></strong></div>
+<div class="detail-fact"><span>Pack size</span><strong id="detail-size"></strong></div>
+<div class="detail-fact"><span>Availability</span><strong id="detail-availability"></strong></div>
+</div>
+<section class="detail-more" aria-labelledby="detail-more-heading">
+<h3 id="detail-more-heading">Good to know</h3>
+<p id="detail-use"></p>
+<p class="detail-package-note">For ingredients, usage instructions, and storage guidance, check the product packaging.</p>
+</section>
+<button id="detail-add" class="add-cart-btn">Add To Cart</button>
+<a href="shop.html"><button class="back-btn">Continue Shopping</button></a>
+</div>
+</section>
+
+<footer>
+<div class="footer-content">
+<div class="footer-section">
+<h3>Easymart</h3>
+<p>Your trusted one-stop shop for quality groceries, household essentials, and everyday convenience.</p>
+<p><i class="fas fa-truck"></i> Reliable delivery countrywide across Kenya.</p>
+</div>
+<div class="footer-section">
+<h3>Customer Care</h3>
+<a href="contact.html">Help Centre</a>
+<a href="contact.html">Delivery Information</a>
+<a href="contact.html">Returns &amp; Refunds</a>
+<a href="contact.html">Give Feedback</a>
+</div>
+<div class="footer-section">
+<h3>Get in Touch</h3>
+<p><i class="fas fa-envelope"></i> easymartkenya90@gmail.com</p>
+<p><i class="fas fa-phone"></i> +254 796 935 621</p>
+<p><i class="fas fa-location-dot"></i> Kangaru, Embu, Kenya</p>
+<div class="footer-socials">
+<a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+</div>
+</div>
+<p class="footer-bottom">&copy; 2026 Easymart. All rights reserved. <span>Fresh choices, delivered simply.</span></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="supabase-config.js" defer></script>
+<script src="product-data.js" defer></script>
+<script src="script.js" defer></script>
+<script src="details.js" defer></script>
+
+<a class="whatsapp-float social-media" href="https://wa.me/254796935621?text=Hello%20Easymart%2C%20I%20need%20help" target="_blank" rel="noopener noreferrer" aria-label="Chat with Easymart on WhatsApp">
+<i class="fab fa-whatsapp" data-name="WhatsApp"></i>
+</a>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Easymart Grocery Store</title>
+
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="image" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZUxVMsB6Jkbj_ilD13NZXjvDrteQXL1a6WJauNutQA&amp;s=10" fetchpriority="high" media="(min-width: 601px)">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js" defer></script>
+
+<link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"></noscript>
+</head>
+
+<body class="home-page">
+
+<header>
+
+<div class="logo">
+<h2 style="#">Easymart</h2>
+</div>
+
+<nav>
+
+<a href="index.html" class="active">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="admin.html" hidden aria-hidden="true">Admin</a>
+
+</nav>
+
+<div class="icons">
+
+<div class="cart" id="cart-icon">
+
+<i class="fas fa-shopping-cart"></i>
+
+<span id="cart-count">0</span>
+
+</div>
+
+<a href="#" class="profile">
+
+<i class="fas fa-user"></i>
+
+</a>
+
+</div>
+
+</header>
+
+<section style="" class="hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <p class="hero-eyebrow" style="font-size: 12px; margin-top:7em;"><i class="fas fa-leaf" aria-hidden="true"></i> Everyday essentials, made easy</p>
+    <h1 id="hero-title">Fresh finds.<br><span>Better living.</span></h1>
+    <p class="hero-description">Your neighborhood one-stop shop for groceries and home essentials—delivered across Nairobi.</p>
+    <a class="hero-cta" href="shop.html">Explore the shop <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    <div class="hero-trust"><span><i class="fas fa-truck-fast" aria-hidden="true"></i> Reliable delivery</span><span><i class="fas fa-basket-shopping" aria-hidden="true"></i> Everyday value</span></div>
+  </div>
+  <div class="hero-stamp" aria-hidden="true"><i class="fas fa-seedling"></i><span>Good food<br>good days</span></div>
+</section>
+
+<section class="products">
+
+<h1>Featured Products</h1>
+
+<!-- New Search and Filter Section -->
+<div class="search-filter">
+<input type="text" id="search-input" placeholder="Search products...">
+<div class="category-dropdown" data-category-dropdown>
+<input type="hidden" id="category-select" value="">
+<button class="category-dropdown-toggle" type="button" aria-haspopup="listbox" aria-expanded="false">
+<span class="category-dropdown-value">All Categories</span><i class="fas fa-chevron-down" aria-hidden="true"></i>
+</button>
+<ul class="category-dropdown-list" role="listbox" hidden>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="">All Categories</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="oil">Cooking Oil</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="flour">Flour & Rice</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="beverages">Beverages</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="personal">Personal Care</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="herbs">Herbs</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="spices">Spices</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="others">Others</button></li>
+</ul>
+</div>
+</div>
+
+<div class="product-grid">
+
+</div>
+<button type="button" class="view-more-products" id="view-more-products" aria-expanded="false" hidden>View more products</button>
+
+</section>
+
+<section class="offer" aria-labelledby="offer-title">
+  <div class="offer-copy">
+    <p class="offer-eyebrow"><i class="fas fa-tag" aria-hidden="true"></i> Special offer</p>
+    <h2 id="offer-title">Everyday essentials, special value.</h2>
+    <p>Explore current offers on groceries and home essentials, and make more of every shop.</p>
+    <a class="offer-cta" href="shop.html">Shop current offers <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+     <div class="offer-products" id="homepage-offers" aria-live="polite">
+     <p class="offer-empty">Current featured promotions will appear here.</p>
+   </div>
+</section>
+
+<footer>
+<div class="footer-content">
+<div class="footer-section">
+<h3>Easymart</h3>
+<p>Your trusted one-stop shop for quality groceries, household essentials, and everyday convenience.</p>
+<p><i class="fas fa-truck"></i> Reliable delivery countrywide across Kenya.</p>
+</div>
+<div class="footer-section">
+<h3>Customer Care</h3>
+<a href="contact.html">Help Centre</a>
+<a href="contact.html">Delivery Information</a>
+<a href="contact.html">Returns &amp; Refunds</a>
+<a href="contact.html">Give Feedback</a>
+</div>
+<div class="footer-section">
+<h3>Get in Touch</h3>
+<p><i class="fas fa-envelope"></i> easymartkenya90@gmail.com</p>
+<p><i class="fas fa-phone"></i> +254 796 935 621</p>
+<p><i class="fas fa-location-dot"></i> Kangaru, Embu, Kenya</p>
+<div class="footer-socials">
+<a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+</div>
+</div>
+<p class="footer-bottom">&copy; 2026 Easymart. All rights reserved. <span>Fresh choices, delivered simply.</span></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="supabase-config.js" defer></script>
+<script src="product-data.js" defer></script>
+<script src="script.js" defer></script>
+
+<a class="whatsapp-float social-media" href="https://wa.me/254796935621?text=Hello%20Easymart%2C%20I%20need%20help" target="_blank" rel="noopener noreferrer" aria-label="Chat with Easymart on WhatsApp">
+<i class="fab fa-whatsapp" data-name="WhatsApp"></i>
+</a>
+</body>
+</html>

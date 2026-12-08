@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop - Easymart</title>
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js" defer></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+<header>
+<div class="logo">
+<h2>Easymart</h2>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html"  class="active">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="admin.html" hidden aria-hidden="true">Admin</a>
+</nav>
+<div class="icons">
+<div class="cart" id="cart-icon">
+<i class="fas fa-shopping-cart"></i>
+<span id="cart-count">0</span>
+</div>
+<a href="#" class="profile">
+<i class="fas fa-user"></i>
+</a>
+</div>
+</header>
+<section class="products">
+<h1>Our Products</h1>
+<!-- New Search and Filter Section -->
+<div class="search-filter">
+<input type="text" id="search-input" placeholder="Search products...">
+<div class="category-dropdown" data-category-dropdown>
+<input type="hidden" id="category-select" value="">
+<button class="category-dropdown-toggle" type="button" aria-haspopup="listbox" aria-expanded="false">
+<span class="category-dropdown-value">All Categories</span><i class="fas fa-chevron-down" aria-hidden="true"></i>
+</button>
+<ul class="category-dropdown-list" role="listbox" hidden>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="">All Categories</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="oil">Cooking Oil</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="flour">Flour & Rice</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="beverages">Beverages</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="personal">Personal Care</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="herbs">Herbs</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="spices">Spices</button></li>
+<li><button type="button" class="category-dropdown-option" role="option" data-value="others">Others</button></li>
+</ul>
+</div>
+</div>
+<div class="product-grid"></div>
+<button type="button" class="view-more-products" id="view-more-products" aria-expanded="false" hidden>View more products</button>
+</section>
+<footer>
+<div class="footer-content">
+<div class="footer-section">
+<h3>Easymart</h3>
+<p>Your trusted one-stop shop for quality groceries, household essentials, and everyday convenience.</p>
+<p><i class="fas fa-truck"></i> Reliable delivery countrywide across Kenya.</p>
+</div>
+<div class="footer-section">
+<h3>Customer Care</h3>
+<a href="contact.html">Help Centre</a>
+<a href="contact.html">Delivery Information</a>
+<a href="contact.html">Returns &amp; Refunds</a>
+<a href="contact.html">Give Feedback</a>
+</div>
+<div class="footer-section">
+<h3>Get in Touch</h3>
+<p><i class="fas fa-envelope"></i> easymartkenya90@gmail.com</p>
+<p><i class="fas fa-phone"></i> +254 796 935 621</p>
+<p><i class="fas fa-location-dot"></i> Kangaru, Embu, Kenya</p>
+<div class="footer-socials">
+<a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+</div>
+</div>
+<p class="footer-bottom">&copy; 2026 Easymart. All rights reserved. <span>Fresh choices, delivered simply.</span></p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="supabase-config.js" defer></script>
+<script src="product-data.js" defer></script>
+<script src="script.js" defer></script>
+<a class="whatsapp-float social-media" href="https://wa.me/254796935621?text=Hello%20Easymart%2C%20I%20need%20help" target="_blank" rel="noopener noreferrer" aria-label="Chat with Easymart on WhatsApp">
+<i class="fab fa-whatsapp" data-name="WhatsApp"></i>
+</a>
+</body>
+</html>

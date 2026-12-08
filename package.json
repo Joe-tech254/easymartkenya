@@ -1,0 +1,11 @@
+{
+  "name": "easymart-supabase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Easymart static storefront connected to Supabase from browser JavaScript",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  }
+}

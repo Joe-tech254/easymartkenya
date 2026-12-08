@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Easymart</title>
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js" defer></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="auth-page">
+
+<header>
+<div class="logo">
+<h2>Easymart</h2>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="admin.html" hidden aria-hidden="true">Admin</a>
+</nav>
+<div class="icons">
+<div class="cart" id="cart-icon">
+<i class="fas fa-shopping-cart"></i>
+<span id="cart-count">0</span>
+</div>
+<a href="#" class="profile">
+<i class="fas fa-user"></i>
+</a>
+</div>
+</header>
+
+<main class="auth-landing">
+<div class="auth-landing-card">
+<div class="auth-landing-art" aria-hidden="true">
+<span class="auth-art-orbit auth-art-orbit-one"></span>
+<span class="auth-art-orbit auth-art-orbit-two"></span>
+<i class="fas fa-basket-shopping"></i>
+<span class="auth-art-leaf"><i class="fas fa-leaf"></i></span>
+</div>
+<div class="auth-landing-copy">
+<span class="auth-landing-kicker"><i class="fas fa-sparkles"></i> WELCOME TO EASMART</span>
+<h1>Good food starts <span>right here.</span></h1>
+<p>Sign in or create an account to enjoy a simpler, fresher way to shop for your everyday essentials.</p>
+<button class="auth-landing-button" type="button" onclick="window.openAuthModal('login')">Sign in or register <i class="fas fa-arrow-right"></i></button>
+<div class="auth-landing-trust"><i class="fas fa-shield-halved"></i><span>Secure account access</span><i class="fas fa-circle-check"></i><span>Freshness, every day</span></div>
+</div>
+</div>
+</main>
+
+<footer>
+<div class="footer-content">
+<div class="footer-section">
+<h3>About Us</h3>
+<p>Easymart is your one-stop shop for all grocery needs with fast delivery.</p>
+</div>
+<div class="footer-section">
+<h3>Quick Links</h3>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+<div class="footer-section">
+<h3>Contact</h3>
+<p>Email: easymartkenya90@gmail.com</p>
+<p>Phone: +254 796 935 621</p>
+</div>
+</div>
+<p class="footer-bottom">&copy; 2023 Easymart. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="supabase-config.js" defer></script>
+<script src="product-data.js" defer></script>
+<script src="script.js" defer></script>
+<a class="whatsapp-float social-media" href="https://wa.me/254796935621?text=Hello%20Easymart%2C%20I%20need%20help" target="_blank" rel="noopener noreferrer" aria-label="Chat with Easymart on WhatsApp">
+<i class="fab fa-whatsapp" data-name="WhatsApp"></i>
+</a>
+</body>
+</html>
